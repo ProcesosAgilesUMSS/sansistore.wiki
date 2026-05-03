@@ -1,4 +1,7 @@
-
+**Duracion Sprint:** 2 semanas
+**Total Sprints:** 4 - 5
+**Inicio:** 2026/04/27
+<br>
 <table border="1">
     <tr>
       <th>Sprint</th>
