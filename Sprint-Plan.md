@@ -1,4 +1,3 @@
-**## # Sprint Plan**
 
 <table border="1">
     <tr>
@@ -36,6 +35,13 @@
       <td>2026-06-09</td>
       <td>2026-06-19</td>
       <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>2026-06-22</td>
+      <td>2026-07-03</td>
+      <td>Stabilization & Release</td>
       <td></td>
     </tr>
 </table>
